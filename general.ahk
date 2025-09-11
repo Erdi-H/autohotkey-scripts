@@ -6,3 +6,6 @@ PgDn::SendEvent "{WheelDown 4}"
 
 ; ---------- email shortcut ----------
 ::@@:: youremail@gmail.com
+
+; ---------- map CapsLock to Esc ----------
+Capslock::Esc
